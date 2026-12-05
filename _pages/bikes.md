@@ -33,5 +33,6 @@ For the bikes we have available, check out the websites of the brands we carry.
 * [Electra](https://electra.trekbikes.com/us/en_US/)
 * [Surly](https://surlybikes.com/)
 * [Soma](https://www.somafab.com/)
+* [Velo Orange](https://velo-orange.com/)
 * [All City Cycles](https://allcitycycles.com/)
 * [Woom](https://woom.com/en_US/)
