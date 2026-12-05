@@ -12,6 +12,12 @@ header:
 
 # Hours
 
+***WINTER HOURS NOW IN EFFECT:
+
+TUESDAY THROUGH SATURDAY NOON - 5PM***
+
+Regular Hours:
+
 Tuesday - Thursday: 10am - 6pm
 
 Friday & Saturday: 10am - 5pm
